@@ -1,0 +1,4 @@
+interface:
+  display_name: "2D买量素材半复刻"
+  short_description: "按参考片半复刻2D买量广告并完成离线预览、混音和交付验收"
+  default_prompt: "请按参考片半复刻这条2D买量素材，先拆事件和素材接口，再做可验证预览，最后按技能验收标准交付。"
